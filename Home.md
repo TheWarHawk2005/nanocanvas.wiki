@@ -1,0 +1,3 @@
+# NanoCanvas
+
+NanoCanvas is a user-friendly JavaScript game framework designed for simplicity and local development. Empowering creators with an intuitive interface, NanoCanvas ensures a low learning curve for game development on the web. With an emphasis on ease of use, NanoCanvas allows you to unleash your creativity directly onto the canvas. Craft captivating games effortlessly, making the game development journey a breeze with NanoCanvas - your gateway to accessible and enjoyable web-based game creation.
